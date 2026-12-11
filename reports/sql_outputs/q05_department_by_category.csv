@@ -1,0 +1,16 @@
+department,rank_in_department,category_name,tickets,pct_of_department
+Billing,1,Billing,130061,54.71
+Billing,2,Refunds,106166,44.66
+Billing,3,Subscription,924,0.39
+Engineering,1,Data Sync,102351,27.07
+Engineering,2,Integrations & API,99754,26.38
+Engineering,3,Bugs & Errors,88406,23.38
+Security,1,Security,114048,99.13
+Security,2,Subscription,566,0.49
+Security,3,Onboarding & How-To,101,0.09
+Tier 1 Support,1,Onboarding & How-To,134718,24.76
+Tier 1 Support,2,Account Management,122661,22.55
+Tier 1 Support,3,Subscription,113877,20.93
+Tier 2 Support,1,Performance,29604,13.16
+Tier 2 Support,2,Bugs & Errors,28205,12.53
+Tier 2 Support,3,Data Sync,27043,12.02

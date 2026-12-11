@@ -1,0 +1,82 @@
+{
+  "rows": 1500000,
+  "columns": 38,
+  "duplicates": {
+    "duplicate_ticket_id": 0,
+    "duplicate_rows_ignoring_id": 0,
+    "unique_raw_texts": 277373,
+    "rows_repeating_raw_text": 1222627,
+    "unique_normalised_texts": 277373,
+    "unique_core_issues": 100,
+    "core_issues_per_issue_type_max": 1,
+    "same_customer_same_core_same_day": 15,
+    "test_rows_whose_exact_text_is_in_train_pct": 87.15
+  },
+  "near_duplicates": {
+    "sample_unique_texts": 20000,
+    "threshold_cosine": 0.8,
+    "share_with_near_duplicate": 0.9681,
+    "share_near_duplicate_same_issue_type": 1.0,
+    "median_nearest_similarity": 0.8869
+  },
+  "label_consistency": {
+    "unique_texts_with_more_than_one_category": 0,
+    "rows_in_those_texts_category": 0,
+    "unique_texts_with_more_than_one_issue_type_id": 0,
+    "rows_in_those_texts_issue_type_id": 0,
+    "unique_texts_with_more_than_one_priority": 129096,
+    "rows_in_those_texts_priority": 1319150,
+    "unique_texts_with_more_than_one_assigned_team": 74809,
+    "rows_in_those_texts_assigned_team": 950381,
+    "issue_types_in_more_than_one_category": 0,
+    "best_possible_accuracy_priority_from_issue_type": 0.484,
+    "best_possible_accuracy_assigned_team_from_issue_type": 0.8098,
+    "best_possible_accuracy_resolution_notes_from_issue_type": 0.3217,
+    "tickets_routed_to_specialist_outside_domain": 4184,
+    "agent_prefix_disagrees_with_team": 0
+  },
+  "rule_checks": {
+    "negative_resolution_time": 1797,
+    "resolution_time_over_720h": 1064,
+    "resolved_before_created": 1802,
+    "closed_before_resolved": 4356,
+    "first_resolved_after_resolved": 6445,
+    "reopened_but_single_resolution": 8018,
+    "not_reopened_but_two_resolutions": 9624,
+    "first_response_after_resolution": 1799,
+    "resolution_time_exceeds_wallclock": 30880,
+    "csat_on_unresolved_ticket": 587,
+    "sla_flag_vs_time_disagree": 11052,
+    "sla_breached_without_resolution": 587,
+    "sla_margin_not_target_minus_time": 19810,
+    "priority_to_sla_target_one_to_one": true,
+    "email_written_with_at_instead_of_symbol": 2000,
+    "declared_language_not_english_but_text_english_pct": 83.29,
+    "non_ascii_text_rows": 0,
+    "rows_with_invalid_resolution_time_any": 4663,
+    "resolved_rows": 1347255
+  },
+  "pii_columns": {
+    "customer_name": {
+      "type": "direct identifier",
+      "unique": 400
+    },
+    "customer_email": {
+      "type": "direct identifier",
+      "unique": 1055202
+    },
+    "customer_age": {
+      "type": "personal attribute",
+      "unique": 57
+    },
+    "customer_gender": {
+      "type": "sensitive attribute",
+      "unique": 3
+    },
+    "assigned_to / resolved_by": {
+      "type": "employee identifier (staff code + initial)",
+      "unique": 44
+    }
+  },
+  "pii_text_scan_total_hits": 0
+}

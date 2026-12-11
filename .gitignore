@@ -1,0 +1,33 @@
+# Data: never commit raw data, databases or derived datasets (they contain PII)
+data/raw/*
+data/interim/*
+data/processed/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+*.db
+*.sqlite
+*.csv.bz2
+*.parquet
+
+# Models
+models/*
+!models/.gitkeep
+
+# Secrets
+.env
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,6 @@
+department,tickets,pct_of_all,cumulative_pct
+Tier 1 Support,544030,36.27,36.27
+Engineering,378148,25.21,61.48
+Billing,237730,15.85,77.33
+Tier 2 Support,225039,15.0,92.33
+Security,115053,7.67,100.0

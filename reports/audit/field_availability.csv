@@ -1,0 +1,39 @@
+field,known,use
+ticket_id,at creation,identifier - never a feature
+created_at,at creation,"feature (time of day, weekday, month)"
+issue_description,at creation,main text input
+product,at creation,feature
+channel,at creation,feature
+region,at creation,feature
+language,at creation,unreliable - does not match the text; do not use
+customer_name,at creation,PII - drop
+customer_email,at creation,"PII - hash to customer_key, never a feature"
+customer_age,at creation,"personal data - band only, fairness checks only"
+customer_gender,at creation,"sensitive - exclude from models, fairness checks only"
+subscription_type,at creation,feature
+customer_tenure_months,at creation,feature (must be as of creation date)
+previous_tickets,at creation,feature (must count only earlier tickets)
+customer_segment,at creation,feature
+category,after triage,TARGET
+issue_type_id,after triage,fine-grained TARGET / relevance label for similar tickets
+priority,after triage,TARGET
+issue_complexity_score,unclear - likely after triage,exclude until provenance is confirmed
+assigned_team,after triage,TARGET (department)
+assigned_to,after triage,leakage - exclude
+status,"after creation, changes over time",leakage - used only to filter rows
+escalated,during handling,leakage - exclude
+escalation_reason,during handling,leakage - exclude
+reopen_count,after resolution,leakage - exclude
+first_response_time_hours,during handling,leakage - exclude
+resolution_time_hours,after resolution,TARGET (resolution time)
+paused_hours,during handling,leakage - exclude
+resolution_wallclock_hours,after resolution,leakage - alternative target only
+first_resolved_at,after resolution,leakage - exclude
+resolved_at,after resolution,leakage - exclude
+closed_at,after resolution,leakage - exclude
+resolved_by,after resolution,leakage - exclude
+resolution_notes,after resolution,TARGET (suggested response)
+sla_target_hours,after triage,leakage - fixed function of priority
+sla_breached,after resolution,leakage - derived from resolution time
+sla_breach_margin,after resolution,leakage - derived from resolution time
+customer_satisfaction_score,after closure,leakage - exclude

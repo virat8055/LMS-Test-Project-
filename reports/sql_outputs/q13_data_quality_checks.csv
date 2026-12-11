@@ -1,0 +1,9 @@
+check_name,rows_failing
+negative resolution_time_hours,1797
+resolution_time_hours > 720 (30 days),1064
+resolved_at earlier than created_at,1802
+closed_at earlier than resolved_at,4356
+first_resolved_at later than resolved_at,6445
+satisfaction score on an unresolved ticket,587
+sla_breached flag disagrees with resolution time vs target,11052
+sla_breached = Yes on a ticket with no resolution,587

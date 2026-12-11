@@ -1,0 +1,397 @@
+month,category_name,tickets,rank_in_month,pct_of_month
+2022-01,Data Sync,2787,1,9.91
+2022-01,Onboarding & How-To,2752,2,9.79
+2022-01,Authentication & Access,2672,3,9.5
+2022-01,Account Management,2643,4,9.4
+2022-01,Billing,2637,5,9.38
+2022-01,Integrations & API,2502,6,8.9
+2022-01,Security,2498,7,8.88
+2022-01,Subscription,2491,8,8.86
+2022-01,Bugs & Errors,2468,9,8.78
+2022-01,Performance,2398,10,8.53
+2022-01,Refunds,2274,11,8.09
+2022-02,Billing,2810,1,9.81
+2022-02,Onboarding & How-To,2768,2,9.67
+2022-02,Data Sync,2753,3,9.62
+2022-02,Account Management,2735,4,9.55
+2022-02,Subscription,2650,5,9.26
+2022-02,Integrations & API,2620,6,9.15
+2022-02,Security,2578,7,9.0
+2022-02,Authentication & Access,2567,8,8.97
+2022-02,Performance,2566,9,8.96
+2022-02,Refunds,2297,10,8.02
+2022-02,Bugs & Errors,2286,11,7.98
+2022-03,Account Management,3317,1,9.77
+2022-03,Onboarding & How-To,3304,2,9.73
+2022-03,Billing,3247,3,9.56
+2022-03,Data Sync,3219,4,9.48
+2022-03,Authentication & Access,3190,5,9.4
+2022-03,Subscription,3028,6,8.92
+2022-03,Security,3008,7,8.86
+2022-03,Integrations & API,3000,8,8.84
+2022-03,Bugs & Errors,2935,9,8.64
+2022-03,Performance,2899,10,8.54
+2022-03,Refunds,2805,11,8.26
+2022-04,Data Sync,3128,1,9.78
+2022-04,Billing,3114,2,9.74
+2022-04,Account Management,3103,3,9.71
+2022-04,Onboarding & How-To,3098,4,9.69
+2022-04,Subscription,2841,5,8.89
+2022-04,Security,2810,6,8.79
+2022-04,Authentication & Access,2809,7,8.79
+2022-04,Performance,2809,7,8.79
+2022-04,Integrations & API,2801,9,8.76
+2022-04,Bugs & Errors,2770,10,8.66
+2022-04,Refunds,2689,11,8.41
+2022-05,Billing,3191,1,9.78
+2022-05,Data Sync,3186,2,9.76
+2022-05,Account Management,3141,3,9.62
+2022-05,Onboarding & How-To,3107,4,9.52
+2022-05,Authentication & Access,2991,5,9.16
+2022-05,Integrations & API,2984,6,9.14
+2022-05,Subscription,2967,7,9.09
+2022-05,Performance,2849,8,8.73
+2022-05,Bugs & Errors,2810,9,8.61
+2022-05,Security,2788,10,8.54
+2022-05,Refunds,2625,11,8.04
+2022-06,Data Sync,3017,1,9.69
+2022-06,Billing,3001,2,9.64
+2022-06,Onboarding & How-To,2975,3,9.55
+2022-06,Account Management,2974,4,9.55
+2022-06,Integrations & API,2862,5,9.19
+2022-06,Authentication & Access,2832,6,9.09
+2022-06,Subscription,2766,7,8.88
+2022-06,Performance,2740,8,8.8
+2022-06,Bugs & Errors,2730,9,8.77
+2022-06,Security,2684,10,8.62
+2022-06,Refunds,2565,11,8.24
+2022-07,Account Management,2843,1,9.91
+2022-07,Data Sync,2761,2,9.62
+2022-07,Onboarding & How-To,2755,3,9.6
+2022-07,Billing,2729,4,9.51
+2022-07,Authentication & Access,2650,5,9.24
+2022-07,Subscription,2589,6,9.02
+2022-07,Security,2585,7,9.01
+2022-07,Performance,2527,8,8.81
+2022-07,Bugs & Errors,2475,9,8.63
+2022-07,Integrations & API,2466,10,8.6
+2022-07,Refunds,2310,11,8.05
+2022-08,Data Sync,2911,1,9.84
+2022-08,Account Management,2838,2,9.59
+2022-08,Onboarding & How-To,2822,3,9.54
+2022-08,Billing,2731,4,9.23
+2022-08,Authentication & Access,2684,5,9.07
+2022-08,Security,2669,6,9.02
+2022-08,Subscription,2645,7,8.94
+2022-08,Integrations & API,2630,8,8.89
+2022-08,Bugs & Errors,2591,9,8.76
+2022-08,Performance,2551,10,8.62
+2022-08,Refunds,2514,11,8.5
+2022-09,Billing,2771,1,9.76
+2022-09,Account Management,2760,2,9.72
+2022-09,Data Sync,2726,3,9.6
+2022-09,Onboarding & How-To,2658,4,9.36
+2022-09,Authentication & Access,2636,5,9.28
+2022-09,Subscription,2586,6,9.11
+2022-09,Integrations & API,2551,7,8.98
+2022-09,Security,2541,8,8.95
+2022-09,Performance,2446,9,8.61
+2022-09,Bugs & Errors,2427,10,8.55
+2022-09,Refunds,2296,11,8.09
+2022-10,Data Sync,2919,1,9.96
+2022-10,Account Management,2767,2,9.44
+2022-10,Onboarding & How-To,2746,3,9.37
+2022-10,Billing,2716,4,9.27
+2022-10,Authentication & Access,2698,5,9.2
+2022-10,Integrations & API,2640,6,9.01
+2022-10,Subscription,2636,7,8.99
+2022-10,Bugs & Errors,2624,8,8.95
+2022-10,Security,2623,9,8.95
+2022-10,Performance,2549,10,8.7
+2022-10,Refunds,2395,11,8.17
+2022-11,Account Management,3218,1,9.87
+2022-11,Data Sync,3149,2,9.66
+2022-11,Onboarding & How-To,3124,3,9.58
+2022-11,Billing,3081,4,9.45
+2022-11,Authentication & Access,3054,5,9.37
+2022-11,Integrations & API,2933,6,9.0
+2022-11,Subscription,2920,7,8.96
+2022-11,Security,2896,8,8.88
+2022-11,Performance,2802,9,8.6
+2022-11,Bugs & Errors,2744,10,8.42
+2022-11,Refunds,2678,11,8.21
+2022-12,Account Management,3600,1,9.8
+2022-12,Onboarding & How-To,3578,2,9.74
+2022-12,Data Sync,3506,3,9.55
+2022-12,Billing,3503,4,9.54
+2022-12,Authentication & Access,3388,5,9.23
+2022-12,Subscription,3321,6,9.04
+2022-12,Bugs & Errors,3277,7,8.92
+2022-12,Security,3237,8,8.81
+2022-12,Integrations & API,3190,9,8.69
+2022-12,Performance,3099,10,8.44
+2022-12,Refunds,3027,11,8.24
+2023-01,Account Management,4070,1,10.07
+2023-01,Data Sync,3874,2,9.58
+2023-01,Onboarding & How-To,3831,3,9.48
+2023-01,Billing,3805,4,9.41
+2023-01,Authentication & Access,3740,5,9.25
+2023-01,Integrations & API,3670,6,9.08
+2023-01,Security,3624,7,8.97
+2023-01,Subscription,3566,8,8.82
+2023-01,Bugs & Errors,3530,9,8.73
+2023-01,Performance,3455,10,8.55
+2023-01,Refunds,3258,11,8.06
+2023-02,Onboarding & How-To,3864,1,9.83
+2023-02,Account Management,3837,2,9.76
+2023-02,Billing,3783,3,9.62
+2023-02,Data Sync,3696,4,9.4
+2023-02,Authentication & Access,3631,5,9.24
+2023-02,Subscription,3505,6,8.92
+2023-02,Security,3494,7,8.89
+2023-02,Integrations & API,3395,8,8.64
+2023-02,Bugs & Errors,3391,9,8.63
+2023-02,Performance,3383,10,8.6
+2023-02,Refunds,3336,11,8.49
+2023-03,Billing,4665,1,10.07
+2023-03,Account Management,4555,2,9.83
+2023-03,Onboarding & How-To,4405,3,9.51
+2023-03,Data Sync,4402,4,9.5
+2023-03,Authentication & Access,4368,5,9.43
+2023-03,Integrations & API,4175,6,9.01
+2023-03,Security,4102,7,8.85
+2023-03,Subscription,4099,8,8.85
+2023-03,Bugs & Errors,3899,9,8.42
+2023-03,Performance,3864,10,8.34
+2023-03,Refunds,3791,11,8.18
+2023-04,Account Management,4177,1,9.94
+2023-04,Billing,4043,2,9.62
+2023-04,Data Sync,4038,3,9.61
+2023-04,Onboarding & How-To,3992,4,9.5
+2023-04,Authentication & Access,3874,5,9.22
+2023-04,Integrations & API,3836,6,9.13
+2023-04,Security,3718,7,8.85
+2023-04,Subscription,3695,8,8.8
+2023-04,Performance,3598,9,8.56
+2023-04,Bugs & Errors,3579,10,8.52
+2023-04,Refunds,3462,11,8.24
+2023-05,Onboarding & How-To,4437,1,9.78
+2023-05,Account Management,4429,2,9.76
+2023-05,Billing,4380,3,9.66
+2023-05,Data Sync,4356,4,9.6
+2023-05,Authentication & Access,4216,5,9.29
+2023-05,Subscription,4078,6,8.99
+2023-05,Security,4004,7,8.83
+2023-05,Integrations & API,3954,8,8.72
+2023-05,Bugs & Errors,3907,9,8.61
+2023-05,Performance,3906,10,8.61
+2023-05,Refunds,3697,11,8.15
+2023-06,Data Sync,4009,1,9.69
+2023-06,Billing,4003,2,9.67
+2023-06,Account Management,3951,3,9.55
+2023-06,Onboarding & How-To,3898,4,9.42
+2023-06,Authentication & Access,3828,5,9.25
+2023-06,Bugs & Errors,3705,6,8.95
+2023-06,Integrations & API,3668,7,8.86
+2023-06,Security,3644,8,8.81
+2023-06,Subscription,3643,9,8.8
+2023-06,Performance,3582,10,8.66
+2023-06,Refunds,3451,11,8.34
+2023-07,Account Management,3799,1,9.85
+2023-07,Billing,3728,2,9.67
+2023-07,Onboarding & How-To,3684,3,9.55
+2023-07,Data Sync,3660,4,9.49
+2023-07,Authentication & Access,3611,5,9.36
+2023-07,Security,3463,6,8.98
+2023-07,Integrations & API,3444,7,8.93
+2023-07,Performance,3386,8,8.78
+2023-07,Subscription,3384,9,8.77
+2023-07,Bugs & Errors,3354,10,8.7
+2023-07,Refunds,3057,11,7.93
+2023-08,Account Management,3864,1,9.86
+2023-08,Billing,3723,2,9.5
+2023-08,Onboarding & How-To,3712,3,9.47
+2023-08,Data Sync,3664,4,9.35
+2023-08,Authentication & Access,3582,5,9.14
+2023-08,Subscription,3567,6,9.1
+2023-08,Security,3539,7,9.03
+2023-08,Bugs & Errors,3429,8,8.75
+2023-08,Integrations & API,3400,9,8.68
+2023-08,Performance,3383,10,8.63
+2023-08,Refunds,3318,11,8.47
+2023-09,Subscription,13392,1,28.72
+2023-09,Account Management,3559,2,7.63
+2023-09,Onboarding & How-To,3559,2,7.63
+2023-09,Billing,3519,4,7.55
+2023-09,Data Sync,3377,5,7.24
+2023-09,Authentication & Access,3321,6,7.12
+2023-09,Integrations & API,3302,7,7.08
+2023-09,Security,3253,8,6.98
+2023-09,Performance,3182,9,6.82
+2023-09,Bugs & Errors,3127,10,6.71
+2023-09,Refunds,3034,11,6.51
+2023-10,Onboarding & How-To,3885,1,9.83
+2023-10,Account Management,3834,2,9.7
+2023-10,Billing,3782,3,9.57
+2023-10,Data Sync,3680,4,9.31
+2023-10,Authentication & Access,3658,5,9.25
+2023-10,Subscription,3596,6,9.1
+2023-10,Security,3498,7,8.85
+2023-10,Bugs & Errors,3494,8,8.84
+2023-10,Integrations & API,3452,9,8.73
+2023-10,Performance,3358,10,8.49
+2023-10,Refunds,3297,11,8.34
+2023-11,Onboarding & How-To,4235,1,9.92
+2023-11,Account Management,4182,2,9.8
+2023-11,Data Sync,4135,3,9.69
+2023-11,Authentication & Access,3964,4,9.29
+2023-11,Billing,3954,5,9.26
+2023-11,Subscription,3884,6,9.1
+2023-11,Integrations & API,3809,7,8.92
+2023-11,Performance,3740,8,8.76
+2023-11,Security,3694,9,8.65
+2023-11,Bugs & Errors,3571,10,8.37
+2023-11,Refunds,3516,11,8.24
+2023-12,Account Management,4371,1,9.67
+2023-12,Data Sync,4328,2,9.58
+2023-12,Onboarding & How-To,4325,3,9.57
+2023-12,Billing,4165,4,9.22
+2023-12,Authentication & Access,4153,5,9.19
+2023-12,Integrations & API,4134,6,9.15
+2023-12,Security,4084,7,9.04
+2023-12,Subscription,4049,8,8.96
+2023-12,Performance,3961,9,8.77
+2023-12,Bugs & Errors,3912,10,8.66
+2023-12,Refunds,3706,11,8.2
+2024-01,Billing,5207,1,9.88
+2024-01,Data Sync,5186,2,9.84
+2024-01,Account Management,5120,3,9.72
+2024-01,Onboarding & How-To,5055,4,9.59
+2024-01,Authentication & Access,4794,5,9.1
+2024-01,Subscription,4698,6,8.91
+2024-01,Integrations & API,4644,7,8.81
+2024-01,Security,4609,8,8.75
+2024-01,Bugs & Errors,4578,9,8.69
+2024-01,Performance,4548,10,8.63
+2024-01,Refunds,4261,11,8.09
+2024-02,Account Management,5193,1,9.93
+2024-02,Data Sync,5056,2,9.67
+2024-02,Billing,5006,3,9.58
+2024-02,Onboarding & How-To,4973,4,9.51
+2024-02,Authentication & Access,4731,5,9.05
+2024-02,Security,4706,6,9.0
+2024-02,Subscription,4696,7,8.98
+2024-02,Integrations & API,4607,8,8.81
+2024-02,Bugs & Errors,4547,9,8.7
+2024-02,Performance,4503,10,8.61
+2024-02,Refunds,4253,11,8.14
+2024-03,Data Sync,5443,1,9.82
+2024-03,Onboarding & How-To,5344,2,9.65
+2024-03,Account Management,5266,3,9.51
+2024-03,Billing,5263,4,9.5
+2024-03,Authentication & Access,5128,5,9.26
+2024-03,Subscription,4948,6,8.93
+2024-03,Integrations & API,4926,7,8.89
+2024-03,Bugs & Errors,4882,8,8.81
+2024-03,Security,4872,9,8.79
+2024-03,Performance,4748,10,8.57
+2024-03,Refunds,4582,11,8.27
+2024-04,Data Sync,5520,1,9.76
+2024-04,Account Management,5479,2,9.69
+2024-04,Onboarding & How-To,5399,3,9.54
+2024-04,Billing,5369,4,9.49
+2024-04,Authentication & Access,5211,5,9.21
+2024-04,Integrations & API,5150,6,9.1
+2024-04,Security,5026,7,8.89
+2024-04,Performance,4960,8,8.77
+2024-04,Subscription,4960,8,8.77
+2024-04,Bugs & Errors,4875,10,8.62
+2024-04,Refunds,4618,11,8.16
+2024-05,Account Management,5671,1,9.96
+2024-05,Data Sync,5482,2,9.62
+2024-05,Onboarding & How-To,5386,3,9.45
+2024-05,Billing,5381,4,9.45
+2024-05,Authentication & Access,5198,5,9.12
+2024-05,Integrations & API,5100,6,8.95
+2024-05,Security,5097,7,8.95
+2024-05,Subscription,5044,8,8.85
+2024-05,Bugs & Errors,5001,9,8.78
+2024-05,Performance,4918,10,8.63
+2024-05,Refunds,4688,11,8.23
+2024-06,Account Management,4743,1,9.66
+2024-06,Billing,4719,2,9.61
+2024-06,Onboarding & How-To,4716,3,9.6
+2024-06,Data Sync,4667,4,9.5
+2024-06,Authentication & Access,4483,5,9.13
+2024-06,Integrations & API,4403,6,8.97
+2024-06,Security,4396,7,8.95
+2024-06,Subscription,4375,8,8.91
+2024-06,Bugs & Errors,4338,9,8.83
+2024-06,Performance,4176,10,8.5
+2024-06,Refunds,4088,11,8.33
+2024-07,Billing,4957,1,9.74
+2024-07,Account Management,4828,2,9.49
+2024-07,Authentication & Access,4822,3,9.48
+2024-07,Data Sync,4798,4,9.43
+2024-07,Onboarding & How-To,4758,5,9.35
+2024-07,Integrations & API,4658,6,9.16
+2024-07,Security,4532,7,8.91
+2024-07,Subscription,4521,8,8.89
+2024-07,Bugs & Errors,4450,9,8.75
+2024-07,Performance,4297,10,8.45
+2024-07,Refunds,4251,11,8.36
+2024-08,Account Management,4654,1,9.87
+2024-08,Billing,4616,2,9.78
+2024-08,Data Sync,4567,3,9.68
+2024-08,Onboarding & How-To,4435,4,9.4
+2024-08,Authentication & Access,4383,5,9.29
+2024-08,Subscription,4217,6,8.94
+2024-08,Performance,4158,7,8.81
+2024-08,Integrations & API,4119,8,8.73
+2024-08,Security,4119,8,8.73
+2024-08,Bugs & Errors,4112,10,8.72
+2024-08,Refunds,3795,11,8.04
+2024-09,Account Management,4415,1,9.83
+2024-09,Data Sync,4361,2,9.71
+2024-09,Billing,4349,3,9.68
+2024-09,Onboarding & How-To,4315,4,9.61
+2024-09,Authentication & Access,4041,5,9.0
+2024-09,Integrations & API,4027,6,8.97
+2024-09,Security,3990,7,8.89
+2024-09,Bugs & Errors,3941,8,8.78
+2024-09,Subscription,3886,9,8.65
+2024-09,Performance,3878,10,8.64
+2024-09,Refunds,3702,11,8.24
+2024-10,Account Management,4907,1,9.74
+2024-10,Data Sync,4893,2,9.71
+2024-10,Billing,4869,3,9.66
+2024-10,Onboarding & How-To,4857,4,9.64
+2024-10,Integrations & API,4590,5,9.11
+2024-10,Performance,4488,6,8.91
+2024-10,Subscription,4477,7,8.88
+2024-10,Security,4448,8,8.83
+2024-10,Authentication & Access,4376,9,8.68
+2024-10,Bugs & Errors,4338,10,8.61
+2024-10,Refunds,4148,11,8.23
+2024-11,Onboarding & How-To,4949,1,9.84
+2024-11,Billing,4890,2,9.72
+2024-11,Data Sync,4803,3,9.55
+2024-11,Account Management,4791,4,9.53
+2024-11,Authentication & Access,4605,5,9.16
+2024-11,Security,4505,6,8.96
+2024-11,Subscription,4477,7,8.9
+2024-11,Bugs & Errors,4428,8,8.8
+2024-11,Performance,4370,9,8.69
+2024-11,Integrations & API,4341,10,8.63
+2024-11,Refunds,4137,11,8.23
+2024-12,Onboarding & How-To,5362,1,9.75
+2024-12,Billing,5293,2,9.63
+2024-12,Data Sync,5275,3,9.6
+2024-12,Account Management,5207,4,9.47
+2024-12,Authentication & Access,5098,5,9.27
+2024-12,Security,4882,6,8.88
+2024-12,Integrations & API,4876,7,8.87
+2024-12,Bugs & Errors,4855,8,8.83
+2024-12,Performance,4844,9,8.81
+2024-12,Subscription,4814,10,8.76
+2024-12,Refunds,4469,11,8.13

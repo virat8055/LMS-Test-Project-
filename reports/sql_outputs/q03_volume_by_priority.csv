@@ -1,0 +1,5 @@
+priority_name,sla_target_hours,tickets,pct_of_all
+Low,120,420377,28.03
+Medium,72,501607,33.44
+High,24,396683,26.45
+Urgent,4,181333,12.09

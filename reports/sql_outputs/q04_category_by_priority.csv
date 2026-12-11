@@ -1,0 +1,45 @@
+category_name,priority_name,tickets,pct_within_category
+Account Management,Low,56211,38.81
+Account Management,Medium,50021,34.54
+Account Management,High,27927,19.28
+Account Management,Urgent,10682,7.37
+Authentication & Access,Low,30155,22.01
+Authentication & Access,Medium,48293,35.25
+Authentication & Access,High,39643,28.94
+Authentication & Access,Urgent,18896,13.79
+Billing,Low,39455,27.59
+Billing,Medium,47296,33.07
+Billing,High,38448,26.89
+Billing,Urgent,17801,12.45
+Bugs & Errors,Low,21432,16.57
+Bugs & Errors,Medium,36705,28.37
+Bugs & Errors,High,46823,36.19
+Bugs & Errors,Urgent,24420,18.87
+Data Sync,Low,33313,23.24
+Data Sync,Medium,47751,33.31
+Data Sync,High,42130,29.39
+Data Sync,Urgent,20138,14.05
+Integrations & API,Low,36576,27.53
+Integrations & API,Medium,47341,35.63
+Integrations & API,High,33972,25.57
+Integrations & API,Urgent,14970,11.27
+Onboarding & How-To,Low,78680,55.0
+Onboarding & How-To,Medium,42571,29.76
+Onboarding & How-To,High,17315,12.1
+Onboarding & How-To,Urgent,4497,3.14
+Performance,Low,27231,21.12
+Performance,Medium,47391,36.76
+Performance,High,37384,29.0
+Performance,Urgent,16915,13.12
+Refunds,Low,22455,18.35
+Refunds,Medium,44658,36.49
+Refunds,High,37468,30.61
+Refunds,Urgent,17809,14.55
+Security,Low,22739,17.2
+Security,Medium,46133,34.89
+Security,High,42611,32.23
+Security,Urgent,20733,15.68
+Subscription,Low,52130,36.45
+Subscription,Medium,43447,30.38
+Subscription,High,32962,23.05
+Subscription,Urgent,14472,10.12

@@ -1,0 +1,21 @@
+priority_name,department,resolved_tickets,mean_hours,median_hours,speed_rank
+Low,Tier 1 Support,191621,5.66,0.79,1
+Low,Billing,52257,9.91,0.83,2
+Low,Engineering,83107,6.42,1.27,3
+Low,Security,18415,23.88,2.77,4
+Low,Tier 2 Support,30828,26.43,13.11,5
+Medium,Tier 1 Support,159515,8.12,1.08,1
+Medium,Engineering,112751,10.28,1.5,2
+Medium,Billing,73781,16.37,3.08,3
+Medium,Security,35976,27.24,8.96,4
+Medium,Tier 2 Support,66775,24.28,11.77,5
+High,Tier 1 Support,97312,8.08,1.5,1
+High,Engineering,99140,9.71,2.34,2
+High,Billing,59179,17.55,6.09,3
+High,Security,32717,19.6,6.31,4
+High,Tier 2 Support,66832,17.3,7.94,5
+Urgent,Tier 1 Support,39447,5.57,1.5,1
+Urgent,Engineering,44059,6.57,2.08,2
+Urgent,Security,15754,11.1,3.28,3
+Urgent,Tier 2 Support,35825,8.72,3.64,4
+Urgent,Billing,27301,10.84,4.1,5

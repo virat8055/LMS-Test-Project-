@@ -1,0 +1,29 @@
+# Project-wide settings. Every script and notebook reads this file through src/config.py.
+
+seed: 42
+
+paths:
+  # Put the raw export here. The loader accepts the .bz2 archive or the decompressed CSV.
+  raw_candidates:
+    - data/raw/IT_Support_Tickets.csv
+    - data/raw/IT_Support_Tickets_csv
+    - data/raw/IT_Support_Tickets_csv.bz2
+  sqlite_db: data/interim/tickets.db
+  figures: reports/figures
+  sql_outputs: reports/sql_outputs
+  audit: reports/audit
+
+# Secret salt for hashing customer identifiers. Override with the env var TICKETS_PII_SALT.
+# Never commit a real salt.
+pii_salt_env: TICKETS_PII_SALT
+
+# Rules used when cleaning resolution time (hours) for analysis and modelling.
+resolution_time:
+  min_valid_hours: 0.0
+  max_valid_hours: 720.0   # 30 days; longer values are treated as outliers for review
+
+# Planned evaluation split (time based), used from Week 2 onwards.
+split:
+  train_end: "2023-12-31 23:59:59"
+  valid_end: "2024-06-30 23:59:59"
+  # test = everything after valid_end

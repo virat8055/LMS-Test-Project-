@@ -1,0 +1,12 @@
+category_name,expected_specialist,tickets,routed_outside_domain,pct
+Subscription,(generalist only),143011,2581,1.805
+Onboarding & How-To,(generalist only),143063,418,0.292
+Account Management,(generalist only),144841,356,0.246
+Authentication & Access,(generalist only),136987,291,0.212
+Integrations & API,Engineering,132859,127,0.096
+Billing,Billing,143000,128,0.09
+Refunds,Billing,122390,78,0.064
+Data Sync,Engineering,143332,78,0.054
+Security,Security,132216,48,0.036
+Bugs & Errors,Engineering,129380,44,0.034
+Performance,Engineering,128921,35,0.027

@@ -1,0 +1,5 @@
+priority_name,sla_target_hours,resolved_tickets,mean_hours,median_hours,p90_hours,pct_over_sla_target,pct_flagged_breached
+Low,120,376228,9.01,1.1,26.19,0.37,0.41
+Medium,72,448798,13.96,2.51,46.63,6.31,5.72
+High,24,355180,12.91,3.66,36.36,15.32,14.42
+Urgent,4,162386,7.96,2.55,18.69,37.76,37.05
