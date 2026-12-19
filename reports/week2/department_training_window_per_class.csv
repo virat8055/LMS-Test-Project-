@@ -1,0 +1,21 @@
+class,precision,recall,f1,support,predicted,training_window,class_weight
+Billing,0.8847,1.0,0.9388,4917,5558,2022-2023 (all train),none
+Engineering,0.6436,1.0,0.7832,6927,10763,2022-2023 (all train),none
+Security,0.8703,1.0,0.9306,2442,2806,2022-2023 (all train),none
+Tier 1 Support,0.8063,0.9082,0.8542,9803,11042,2022-2023 (all train),none
+Tier 2 Support,0.0,0.0,0.0,6080,0,2022-2023 (all train),none
+Billing,0.8847,1.0,0.9388,4917,5558,2022-2023 (all train),balanced
+Engineering,0.6436,1.0,0.7832,6927,10763,2022-2023 (all train),balanced
+Security,0.8703,1.0,0.9306,2442,2806,2022-2023 (all train),balanced
+Tier 1 Support,0.9184,0.839,0.8769,9803,8956,2022-2023 (all train),balanced
+Tier 2 Support,0.675,0.2316,0.3448,6080,2086,2022-2023 (all train),balanced
+Billing,0.8847,1.0,0.9388,4917,5558,2023 only (after Tier 2 launch),none
+Engineering,0.6436,1.0,0.7832,6927,10763,2023 only (after Tier 2 launch),none
+Security,0.8703,1.0,0.9306,2442,2806,2023 only (after Tier 2 launch),none
+Tier 1 Support,0.9056,0.8551,0.8796,9803,9257,2023 only (after Tier 2 launch),none
+Tier 2 Support,0.7087,0.2081,0.3217,6080,1785,2023 only (after Tier 2 launch),none
+Billing,0.8847,1.0,0.9388,4917,5558,2023 only (after Tier 2 launch),balanced
+Engineering,0.6436,1.0,0.7832,6927,10763,2023 only (after Tier 2 launch),balanced
+Security,0.8703,1.0,0.9306,2442,2806,2023 only (after Tier 2 launch),balanced
+Tier 1 Support,0.9184,0.839,0.8769,9803,8956,2023 only (after Tier 2 launch),balanced
+Tier 2 Support,0.675,0.2316,0.3448,6080,2086,2023 only (after Tier 2 launch),balanced

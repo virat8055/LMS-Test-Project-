@@ -1,0 +1,10 @@
+target,features,train_rows,accuracy,balanced_accuracy,macro_f1,weighted_f1,macro_precision,macro_recall,quadratic_kappa,urgent_recall,under_prioritised_pct,fit_seconds,security_recall
+priority,text only,300000,0.4268,0.4464,0.3582,0.3699,0.314,0.4464,0.4998,0.6162,27.6012,2.7,
+priority,text + creation-time metadata,300000,0.4272,0.4462,0.3595,0.3714,0.4293,0.4462,0.4997,0.6124,27.6476,4.1,
+priority,LEAK: + sla_target_hours,300000,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.2,
+priority,UNCONFIRMED: + issue_complexity_score,300000,0.4274,0.4463,0.36,0.372,0.4371,0.4463,0.4997,0.6116,27.6575,6.2,
+assigned_team,text only,300000,0.7928,0.8141,0.7749,0.7626,0.7984,0.8141,,,,4.2,1.0
+assigned_team,text + creation-time metadata,300000,0.7928,0.8141,0.7749,0.7626,0.7984,0.8141,,,,11.8,1.0
+assigned_team,LEAK: + assigned_to team prefix,300000,1.0,1.0,1.0,1.0,1.0,1.0,,,,1.2,1.0
+category,text only,300000,1.0,1.0,1.0,1.0,1.0,1.0,,,,1.8,
+category,text + creation-time metadata,300000,1.0,1.0,1.0,1.0,1.0,1.0,,,,2.0,

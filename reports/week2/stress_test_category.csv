@@ -1,0 +1,7 @@
+model,class_weight,tickets,accuracy,balanced_accuracy,macro_f1,weighted_f1,macro_precision,macro_recall
+Logistic Regression,none,55,0.3455,0.3455,0.3093,0.3093,0.2874,0.3455
+Naive Bayes,none,55,0.3455,0.3455,0.2948,0.2948,0.2716,0.3455
+Linear SVM,none,55,0.3636,0.3636,0.3286,0.3286,0.3097,0.3636
+Logistic Regression,balanced,55,0.3636,0.3636,0.3237,0.3237,0.2995,0.3636
+Naive Bayes,balanced,55,0.3455,0.3455,0.2948,0.2948,0.2716,0.3455
+Linear SVM,balanced,55,0.3636,0.3636,0.3286,0.3286,0.3097,0.3636

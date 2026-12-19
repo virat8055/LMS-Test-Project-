@@ -1,0 +1,10 @@
+measure,value
+rows,1500000
+near-duplicate clusters (normalised raw text),277373
+rows that repeat an earlier ticket in their cluster,1222627
+unique cleaned texts,100
+rows flagged seen_text (excluded from valid/test),549947
+train rows,878376
+train unique cleaned texts,100
+valid rows,41508
+test rows,30169

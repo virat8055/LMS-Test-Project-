@@ -4,7 +4,7 @@ Two kinds of PII exist in this project:
 1. Structured columns (customer_name, customer_email, customer_age, customer_gender).
    These are dropped, hashed or banded before data leaves data/raw/.
 2. Free text (issue_description, resolution_notes). These are scanned with the
-   patterns below and any hit is replaced with a typed placeholder such as [EMAIL].
+   patterns below and any hit is replaced with a typed placeholder such as <EMAIL>.
 """
 from __future__ import annotations
 
@@ -23,7 +23,8 @@ PII_PATTERNS: dict[str, str] = {
     "IPV6": r"\b(?:[0-9a-fA-F]{1,4}:){3,7}[0-9a-fA-F]{1,4}\b",
     "PHONE": r"(?<!\w)\+?\d[\d\s().-]{8,}\d(?!\w)",
     "CARD": r"\b(?:\d[ -]?){13,16}\b",
-    "CREDENTIAL": r"(?i)\b(?:password|passwd|pwd|passcode|api[_ -]?key|secret|token|otp)\b\s*(?:is|:|=)\s*\S+",
+    # value must contain a digit or symbol, so "password is right" is not masked
+    "CREDENTIAL": r"(?i)\b(?:password|passwd|pwd|passcode|api[_ -]?key|secret|token|otp)\b\s*(?:[:=]|is)\s*(?=\S*[\d@#$%^&*!_\-])\S{4,}",
     "URL": r"https?://\S+",
 }
 _COMPILED = {k: re.compile(v) for k, v in PII_PATTERNS.items()}
@@ -46,10 +47,10 @@ def mask_text(text: str, names: set[str] | None = None) -> str:
     out = text
     for name, rx in _COMPILED.items():
         tag = "EMAIL" if name.startswith("EMAIL") else name
-        out = rx.sub(f"[{tag}]", out)
+        out = rx.sub(f"<{tag}>", out)
     if names:
         name_rx = re.compile(r"\b(?:" + "|".join(map(re.escape, sorted(names))) + r")\b")
-        out = name_rx.sub("[NAME]", out)
+        out = name_rx.sub("<NAME>", out)
     return out
 
 

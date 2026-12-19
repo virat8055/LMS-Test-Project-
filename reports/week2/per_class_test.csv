@@ -1,0 +1,161 @@
+class,precision,recall,f1,support,predicted,target,model,class_weight
+Account Management,0.0,0.0,0.0,2972,0,category,Most frequent class,-
+Authentication & Access,0.0,0.0,0.0,2715,0,category,Most frequent class,-
+Billing,0.0,0.0,0.0,2795,0,category,Most frequent class,-
+Bugs & Errors,0.0,0.0,0.0,2714,0,category,Most frequent class,-
+Data Sync,0.0,0.0,0.0,2697,0,category,Most frequent class,-
+Integrations & API,0.0,0.0,0.0,2687,0,category,Most frequent class,-
+Onboarding & How-To,0.0,0.0,0.0,2659,0,category,Most frequent class,-
+Performance,0.0,0.0,0.0,2665,0,category,Most frequent class,-
+Refunds,0.0,0.0,0.0,2763,0,category,Most frequent class,-
+Security,0.0,0.0,0.0,2806,0,category,Most frequent class,-
+Subscription,0.0894,1.0,0.1641,2696,30169,category,Most frequent class,-
+Account Management,1.0,1.0,1.0,2972,2972,category,Text lookup (majority label per text),-
+Authentication & Access,1.0,1.0,1.0,2715,2715,category,Text lookup (majority label per text),-
+Billing,1.0,1.0,1.0,2795,2795,category,Text lookup (majority label per text),-
+Bugs & Errors,1.0,1.0,1.0,2714,2714,category,Text lookup (majority label per text),-
+Data Sync,1.0,1.0,1.0,2697,2697,category,Text lookup (majority label per text),-
+Integrations & API,1.0,1.0,1.0,2687,2687,category,Text lookup (majority label per text),-
+Onboarding & How-To,1.0,1.0,1.0,2659,2659,category,Text lookup (majority label per text),-
+Performance,1.0,1.0,1.0,2665,2665,category,Text lookup (majority label per text),-
+Refunds,1.0,1.0,1.0,2763,2763,category,Text lookup (majority label per text),-
+Security,1.0,1.0,1.0,2806,2806,category,Text lookup (majority label per text),-
+Subscription,1.0,1.0,1.0,2696,2696,category,Text lookup (majority label per text),-
+Account Management,1.0,1.0,1.0,2972,2972,category,Logistic Regression,none
+Authentication & Access,1.0,1.0,1.0,2715,2715,category,Logistic Regression,none
+Billing,1.0,1.0,1.0,2795,2795,category,Logistic Regression,none
+Bugs & Errors,1.0,1.0,1.0,2714,2714,category,Logistic Regression,none
+Data Sync,1.0,1.0,1.0,2697,2697,category,Logistic Regression,none
+Integrations & API,1.0,1.0,1.0,2687,2687,category,Logistic Regression,none
+Onboarding & How-To,1.0,1.0,1.0,2659,2659,category,Logistic Regression,none
+Performance,1.0,1.0,1.0,2665,2665,category,Logistic Regression,none
+Refunds,1.0,1.0,1.0,2763,2763,category,Logistic Regression,none
+Security,1.0,1.0,1.0,2806,2806,category,Logistic Regression,none
+Subscription,1.0,1.0,1.0,2696,2696,category,Logistic Regression,none
+Account Management,1.0,1.0,1.0,2972,2972,category,Naive Bayes,none
+Authentication & Access,1.0,1.0,1.0,2715,2715,category,Naive Bayes,none
+Billing,1.0,1.0,1.0,2795,2795,category,Naive Bayes,none
+Bugs & Errors,1.0,1.0,1.0,2714,2714,category,Naive Bayes,none
+Data Sync,1.0,1.0,1.0,2697,2697,category,Naive Bayes,none
+Integrations & API,1.0,1.0,1.0,2687,2687,category,Naive Bayes,none
+Onboarding & How-To,1.0,1.0,1.0,2659,2659,category,Naive Bayes,none
+Performance,1.0,1.0,1.0,2665,2665,category,Naive Bayes,none
+Refunds,1.0,1.0,1.0,2763,2763,category,Naive Bayes,none
+Security,1.0,1.0,1.0,2806,2806,category,Naive Bayes,none
+Subscription,1.0,1.0,1.0,2696,2696,category,Naive Bayes,none
+Account Management,1.0,1.0,1.0,2972,2972,category,Linear SVM,none
+Authentication & Access,1.0,1.0,1.0,2715,2715,category,Linear SVM,none
+Billing,1.0,1.0,1.0,2795,2795,category,Linear SVM,none
+Bugs & Errors,1.0,1.0,1.0,2714,2714,category,Linear SVM,none
+Data Sync,1.0,1.0,1.0,2697,2697,category,Linear SVM,none
+Integrations & API,1.0,1.0,1.0,2687,2687,category,Linear SVM,none
+Onboarding & How-To,1.0,1.0,1.0,2659,2659,category,Linear SVM,none
+Performance,1.0,1.0,1.0,2665,2665,category,Linear SVM,none
+Refunds,1.0,1.0,1.0,2763,2763,category,Linear SVM,none
+Security,1.0,1.0,1.0,2806,2806,category,Linear SVM,none
+Subscription,1.0,1.0,1.0,2696,2696,category,Linear SVM,none
+Account Management,1.0,1.0,1.0,2972,2972,category,Logistic Regression,balanced
+Authentication & Access,1.0,1.0,1.0,2715,2715,category,Logistic Regression,balanced
+Billing,1.0,1.0,1.0,2795,2795,category,Logistic Regression,balanced
+Bugs & Errors,1.0,1.0,1.0,2714,2714,category,Logistic Regression,balanced
+Data Sync,1.0,1.0,1.0,2697,2697,category,Logistic Regression,balanced
+Integrations & API,1.0,1.0,1.0,2687,2687,category,Logistic Regression,balanced
+Onboarding & How-To,1.0,1.0,1.0,2659,2659,category,Logistic Regression,balanced
+Performance,1.0,1.0,1.0,2665,2665,category,Logistic Regression,balanced
+Refunds,1.0,1.0,1.0,2763,2763,category,Logistic Regression,balanced
+Security,1.0,1.0,1.0,2806,2806,category,Logistic Regression,balanced
+Subscription,1.0,1.0,1.0,2696,2696,category,Logistic Regression,balanced
+Account Management,1.0,1.0,1.0,2972,2972,category,Naive Bayes,balanced
+Authentication & Access,1.0,1.0,1.0,2715,2715,category,Naive Bayes,balanced
+Billing,1.0,1.0,1.0,2795,2795,category,Naive Bayes,balanced
+Bugs & Errors,1.0,1.0,1.0,2714,2714,category,Naive Bayes,balanced
+Data Sync,1.0,1.0,1.0,2697,2697,category,Naive Bayes,balanced
+Integrations & API,1.0,1.0,1.0,2687,2687,category,Naive Bayes,balanced
+Onboarding & How-To,1.0,1.0,1.0,2659,2659,category,Naive Bayes,balanced
+Performance,1.0,1.0,1.0,2665,2665,category,Naive Bayes,balanced
+Refunds,1.0,1.0,1.0,2763,2763,category,Naive Bayes,balanced
+Security,1.0,1.0,1.0,2806,2806,category,Naive Bayes,balanced
+Subscription,1.0,1.0,1.0,2696,2696,category,Naive Bayes,balanced
+Account Management,1.0,1.0,1.0,2972,2972,category,Linear SVM,balanced
+Authentication & Access,1.0,1.0,1.0,2715,2715,category,Linear SVM,balanced
+Billing,1.0,1.0,1.0,2795,2795,category,Linear SVM,balanced
+Bugs & Errors,1.0,1.0,1.0,2714,2714,category,Linear SVM,balanced
+Data Sync,1.0,1.0,1.0,2697,2697,category,Linear SVM,balanced
+Integrations & API,1.0,1.0,1.0,2687,2687,category,Linear SVM,balanced
+Onboarding & How-To,1.0,1.0,1.0,2659,2659,category,Linear SVM,balanced
+Performance,1.0,1.0,1.0,2665,2665,category,Linear SVM,balanced
+Refunds,1.0,1.0,1.0,2763,2763,category,Linear SVM,balanced
+Security,1.0,1.0,1.0,2806,2806,category,Linear SVM,balanced
+Subscription,1.0,1.0,1.0,2696,2696,category,Linear SVM,balanced
+Low,0.0,0.0,0.0,8438,0,priority,Most frequent class,-
+Medium,0.3341,1.0,0.5009,10080,30169,priority,Most frequent class,-
+High,0.0,0.0,0.0,8016,0,priority,Most frequent class,-
+Urgent,0.0,0.0,0.0,3635,0,priority,Most frequent class,-
+Low,0.5582,0.7006,0.6214,8438,10591,priority,Text lookup (majority label per text),-
+Medium,0.4525,0.4688,0.4605,10080,10443,priority,Text lookup (majority label per text),-
+High,0.4566,0.5203,0.4864,8016,9135,priority,Text lookup (majority label per text),-
+Urgent,0.0,0.0,0.0,3635,0,priority,Text lookup (majority label per text),-
+Low,0.5582,0.7006,0.6214,8438,10591,priority,Logistic Regression,none
+Medium,0.4525,0.4688,0.4605,10080,10443,priority,Logistic Regression,none
+High,0.4566,0.5203,0.4864,8016,9135,priority,Logistic Regression,none
+Urgent,0.0,0.0,0.0,3635,0,priority,Logistic Regression,none
+Low,0.5582,0.7006,0.6214,8438,10591,priority,Naive Bayes,none
+Medium,0.4525,0.4688,0.4605,10080,10443,priority,Naive Bayes,none
+High,0.4571,0.5016,0.4783,8016,8796,priority,Naive Bayes,none
+Urgent,0.2507,0.0234,0.0428,3635,339,priority,Naive Bayes,none
+Low,0.5582,0.7006,0.6214,8438,10591,priority,Linear SVM,none
+Medium,0.4525,0.4688,0.4605,10080,10443,priority,Linear SVM,none
+High,0.4566,0.5203,0.4864,8016,9135,priority,Linear SVM,none
+Urgent,0.0,0.0,0.0,3635,0,priority,Linear SVM,none
+Low,0.5582,0.7006,0.6214,8438,10591,priority,Logistic Regression,balanced
+Medium,0.4525,0.4688,0.4605,10080,10443,priority,Logistic Regression,balanced
+High,0.0,0.0,0.0,8016,0,priority,Logistic Regression,balanced
+Urgent,0.2452,0.6162,0.3508,3635,9135,priority,Logistic Regression,balanced
+Low,0.5582,0.7006,0.6214,8438,10591,priority,Naive Bayes,balanced
+Medium,0.4525,0.4688,0.4605,10080,10443,priority,Naive Bayes,balanced
+High,0.0,0.0,0.0,8016,0,priority,Naive Bayes,balanced
+Urgent,0.2452,0.6162,0.3508,3635,9135,priority,Naive Bayes,balanced
+Low,0.5582,0.7006,0.6214,8438,10591,priority,Linear SVM,balanced
+Medium,0.4525,0.4688,0.4605,10080,10443,priority,Linear SVM,balanced
+High,0.0,0.0,0.0,8016,0,priority,Linear SVM,balanced
+Urgent,0.2452,0.6162,0.3508,3635,9135,priority,Linear SVM,balanced
+Billing,0.0,0.0,0.0,4917,0,assigned_team,Most frequent class,-
+Engineering,0.0,0.0,0.0,6927,0,assigned_team,Most frequent class,-
+Security,0.0,0.0,0.0,2442,0,assigned_team,Most frequent class,-
+Tier 1 Support,0.3249,1.0,0.4905,9803,30169,assigned_team,Most frequent class,-
+Tier 2 Support,0.0,0.0,0.0,6080,0,assigned_team,Most frequent class,-
+Billing,0.8847,1.0,0.9388,4917,5558,assigned_team,Text lookup (majority label per text),-
+Engineering,0.6436,1.0,0.7832,6927,10763,assigned_team,Text lookup (majority label per text),-
+Security,0.8703,1.0,0.9306,2442,2806,assigned_team,Text lookup (majority label per text),-
+Tier 1 Support,0.8063,0.9082,0.8542,9803,11042,assigned_team,Text lookup (majority label per text),-
+Tier 2 Support,0.0,0.0,0.0,6080,0,assigned_team,Text lookup (majority label per text),-
+Billing,0.8847,1.0,0.9388,4917,5558,assigned_team,Logistic Regression,none
+Engineering,0.6436,1.0,0.7832,6927,10763,assigned_team,Logistic Regression,none
+Security,0.8703,1.0,0.9306,2442,2806,assigned_team,Logistic Regression,none
+Tier 1 Support,0.8063,0.9082,0.8542,9803,11042,assigned_team,Logistic Regression,none
+Tier 2 Support,0.0,0.0,0.0,6080,0,assigned_team,Logistic Regression,none
+Billing,0.8847,1.0,0.9388,4917,5558,assigned_team,Naive Bayes,none
+Engineering,0.6436,1.0,0.7832,6927,10763,assigned_team,Naive Bayes,none
+Security,0.8703,1.0,0.9306,2442,2806,assigned_team,Naive Bayes,none
+Tier 1 Support,0.9056,0.8551,0.8796,9803,9257,assigned_team,Naive Bayes,none
+Tier 2 Support,0.7087,0.2081,0.3217,6080,1785,assigned_team,Naive Bayes,none
+Billing,0.8847,1.0,0.9388,4917,5558,assigned_team,Linear SVM,none
+Engineering,0.6436,1.0,0.7832,6927,10763,assigned_team,Linear SVM,none
+Security,0.8703,1.0,0.9306,2442,2806,assigned_team,Linear SVM,none
+Tier 1 Support,0.8063,0.9082,0.8542,9803,11042,assigned_team,Linear SVM,none
+Tier 2 Support,0.0,0.0,0.0,6080,0,assigned_team,Linear SVM,none
+Billing,0.8847,1.0,0.9388,4917,5558,assigned_team,Logistic Regression,balanced
+Engineering,0.6436,1.0,0.7832,6927,10763,assigned_team,Logistic Regression,balanced
+Security,0.8703,1.0,0.9306,2442,2806,assigned_team,Logistic Regression,balanced
+Tier 1 Support,0.9184,0.839,0.8769,9803,8956,assigned_team,Logistic Regression,balanced
+Tier 2 Support,0.675,0.2316,0.3448,6080,2086,assigned_team,Logistic Regression,balanced
+Billing,0.8847,1.0,0.9388,4917,5558,assigned_team,Naive Bayes,balanced
+Engineering,0.6436,1.0,0.7832,6927,10763,assigned_team,Naive Bayes,balanced
+Security,0.8703,1.0,0.9306,2442,2806,assigned_team,Naive Bayes,balanced
+Tier 1 Support,0.9184,0.839,0.8769,9803,8956,assigned_team,Naive Bayes,balanced
+Tier 2 Support,0.675,0.2316,0.3448,6080,2086,assigned_team,Naive Bayes,balanced
+Billing,0.8847,1.0,0.9388,4917,5558,assigned_team,Linear SVM,balanced
+Engineering,0.6436,1.0,0.7832,6927,10763,assigned_team,Linear SVM,balanced
+Security,0.8703,1.0,0.9306,2442,2806,assigned_team,Linear SVM,balanced
+Tier 1 Support,0.9184,0.839,0.8769,9803,8956,assigned_team,Linear SVM,balanced
+Tier 2 Support,0.675,0.2316,0.3448,6080,2086,assigned_team,Linear SVM,balanced

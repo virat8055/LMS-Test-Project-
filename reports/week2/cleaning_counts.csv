@@ -1,0 +1,11 @@
+step,description,unique_texts_changed,rows_changed,pct_rows_changed,skipped
+ascii,Convert Unicode to plain ASCII,0,0,0.0,False
+pii,"Replace PII with typed placeholders (<EMAIL>, <IPV4>, <PHONE>, <CARD>, <CREDENTIAL>, <URL>)",0,0,0.0,False
+signature,Remove trailing signature / sign-off with a name,0,0,0.0,False
+lowercase,"Lower-case text, keep placeholders upper-case",277373,1500000,100.0,False
+greeting,Remove leading greeting,237715,1269853,84.66,False
+opener,Remove stock opener phrase,242727,1295389,86.36,False
+product,Remove '(on the <product>)' mention; product is a structured field,221373,369923,24.66,False
+closer,Remove stock closing sentence,249769,1332896,88.86,False
+whitespace,"Collapse whitespace and repeated punctuation, trim edge punctuation",174298,928480,61.9,False
+empty_after_cleaning,Rows left with no text,0,0,0.0,False

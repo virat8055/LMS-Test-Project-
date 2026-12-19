@@ -1,0 +1,4 @@
+period,seen_text,test,train,valid,rows_in_period
+train,0,0,878376,0,878376
+valid,281502,0,0,41508,323010
+test,268445,30169,0,0,298614

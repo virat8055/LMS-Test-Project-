@@ -35,7 +35,7 @@ def test_language_guess():
 
 def test_mask_text():
     out = mask_text("mail a.b@x.com or john at gmail.com from 10.0.0.1, password: hunter2", names={"John"})
-    assert "[EMAIL]" in out and "[IPV4]" in out and "[CREDENTIAL]" in out
+    assert "<EMAIL>" in out and "<IPV4>" in out and "<CREDENTIAL>" in out
     assert "a.b@x.com" not in out and "hunter2" not in out and "10.0.0.1" not in out
 
 

@@ -1,0 +1,56 @@
+text,category,paraphrases
+"Our two company logins should really be one. Is it possible to combine them?",Account Management,can i merge two accounts into one?
+"Need to give my colleague the same admin rights I have, where is that option?",Account Management,how do i add another admin?
+"Our account got suspended last week and I would like it switched back on.",Account Management,how do i reactivate a suspended account?
+"I am leaving the company, please hand the account over to my manager.",Account Management,how do i transfer account ownership?
+"Which country are your servers in? Legal wants to know where our files live.",Account Management,where is my data physically stored?
+"Password is right but the site still says login failed.",Authentication & Access,i am unable to access my account after entering correct credentials
+"The SMS code for login never shows up on my mobile.",Authentication & Access,two-factor authentication codes are not being delivered to my phone
+"Got locked out after a few wrong tries, how long until I can sign in again?",Authentication & Access,my account is locked after too many login attempts
+"The app signs me out constantly, I have to log back in all day.",Authentication & Access,i keep getting logged out every few minutes
+"We want staff to use Okta single sign-on with your product. Can you help with setup?",Authentication & Access,i need help configuring sso for my organization
+"My card was hit two times for this month.",Billing,i was charged twice for the same billing period
+"Could you send me the PDF bill for last month? Our accountant needs it.",Billing,i need a copy of my latest invoice
+"We are a German business, please put our VAT number on future bills.",Billing,i need to add my vat/tax id to my billing profile
+"Money left my bank account but your page says the payment did not go through.",Billing,the payment was deducted but the transaction shows failed
+"Bills should go to finance@example.com from now on, not to me.",Billing,please change the email address my invoices are sent to
+"Every time I attach a document the whole program closes.",Bugs & Errors,the application crashes whenever i try to upload a file
+"The Save button does nothing, my edits are lost after refresh.",Bugs & Errors,my changes aren't being saved when i hit save
+"Clicking Help in the menu opens a page not found.",Bugs & Errors,a link in the app leads to a 404 page
+"Since the new version the monthly report comes out broken.",Bugs & Errors,i found a bug in the latest update affecting report generation
+"The total column adds the numbers wrong.",Bugs & Errors,a calculated field is showing the wrong result
+"What I changed on my laptop does not show up on my phone.",Data Sync,the system is not syncing data across devices properly
+"Half of the contacts came across, the rest are just gone.",Data Sync,only some of my records synced; others are missing
+"Edited the same note on tablet and desktop and now it complains about a conflict.",Data Sync,i'm getting sync-conflict errors when editing on two devices
+"Is there a button to push everything to update right now?",Data Sync,how do i force a manual re-sync?
+"All the times are off by five and a half hours after the update came through.",Data Sync,timestamps are showing in the wrong timezone after sync
+"Where do I create a key so my script can call your service?",Integrations & API,how do i generate an api key?
+"We keep receiving 429 too many requests from your endpoints.",Integrations & API,i'm hitting rate limits on the api
+"I want a callback URL to be notified when a record changes. How?",Integrations & API,i need help setting up a webhook
+"Since your update our Zapier link has stopped doing anything.",Integrations & API,my integration stopped working after an update
+"Is there a developer reference somewhere online?",Integrations & API,where can i find the api documentation?
+"First day using this, where do I even begin?",Onboarding & How-To,i'm new - how do i get started?
+"How can I bring my colleagues into our workspace?",Onboarding & How-To,how do i invite team members?
+"I want to get my spreadsheet of customers out as a CSV file.",Onboarding & How-To,how do i export my data to csv?
+"We are moving from Trello, can we bring our boards in?",Onboarding & How-To,how do i import data from another tool?
+"How do I stop getting an email for every single update?",Onboarding & How-To,how do i configure notifications?
+"The dashboard takes ages to show anything.",Performance,i am experiencing very slow performance while using the dashboard
+"Big reports never finish, they just stop after a minute.",Performance,large reports time out before they finish generating
+"Finding a customer by name takes almost a minute.",Performance,search results take forever to return
+"Chrome is using 3 GB just for your tab.",Performance,the app uses a lot of memory in my browser
+"Everything got sluggish after you released the new version.",Performance,performance got worse after the latest update
+"I would like my money back for the last payment.",Refunds,i would like to request a refund for the recent charge
+"You approved a refund two weeks ago and I still have not seen it.",Refunds,where is my refund? it's been a while
+"I only got part of the amount back, the rest is missing.",Refunds,the refund i received was less than expected
+"Can I get back what I paid for the months I will not use?",Refunds,can i get a partial refund for unused time?
+"My bank opened a dispute on your charge, what happens next?",Refunds,i filed a chargeback with my bank; what now?
+"Someone else seems to be using my login, I see things I did not do.",Security,i think my account has been compromised
+"I got a mail that looks like it is from you asking for my password, it is fake.",Security,i received a phishing email pretending to be you
+"Only our office network at 10.0.0.0 should be able to sign in. Can we lock that down?",Security,how do i restrict access to certain ip addresses?
+"Please wipe everything you store about me under GDPR.",Security,please permanently delete my personal data
+"Our auditor asks for your SOC 2 report.",Security,can you share your soc 2 / security documentation?
+"Our team grew, we need 10 more user licences.",Subscription,i need to change the number of seats on my plan
+"Please stop the plan from renewing by itself at the end of the year.",Subscription,how do i turn off auto-renewal?
+"I want to move down to the cheaper tier.",Subscription,i want to downgrade my plan
+"The trial runs out tomorrow, can I have a few more days?",Subscription,can i extend my free trial?
+"On what date will I be billed for the next year?",Subscription,when does my subscription renew?

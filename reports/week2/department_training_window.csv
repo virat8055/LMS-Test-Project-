@@ -1,0 +1,5 @@
+training_window,train_rows,class_weight,accuracy,balanced_accuracy,macro_f1,weighted_f1,macro_precision,macro_recall,security_recall
+2022-2023 (all train),878376,none,0.7686,0.7816,0.7014,0.6857,0.641,0.7816,1.0
+2022-2023 (all train),878376,balanced,0.7928,0.8141,0.7749,0.7626,0.7984,0.8141,1.0
+2023 only (after Tier 2 launch),506603,none,0.7933,0.8126,0.7708,0.7588,0.8026,0.8126,1.0
+2023 only (after Tier 2 launch),506603,balanced,0.7928,0.8141,0.7749,0.7626,0.7984,0.8141,1.0
