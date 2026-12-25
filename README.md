@@ -21,6 +21,16 @@ When a ticket is created, the system will:
 | Data quality and privacy report (with PII handling plan) | [`docs/data_quality_privacy_report.md`](docs/data_quality_privacy_report.md) |
 | Repository skeleton with fixed seeds | this repository (`config/config.yaml`, `src/config.py`) |
 
+## Week 3 status: transformers and resolution time prediction
+
+| Task | File | Status |
+|---|---|---|
+| Sentence Transformer embeddings + classifier | [`notebooks/05_transformers_colab.ipynb`](notebooks/05_transformers_colab.ipynb), [`src/transformer_models.py`](src/transformer_models.py) | Ready to run on a free Colab T4 GPU |
+| Fine-tuned DistilBERT (category, priority, department) | same notebook | Ready to run on Colab |
+| TF-IDF vs embeddings vs fine-tuned, gain vs cost | [`docs/week3/model_comparison.md`](docs/week3/model_comparison.md) | TF-IDF done; transformer rows filled after the Colab run |
+| Confidence threshold, low confidence to manual triage | [`src/confidence.py`](src/confidence.py), notebook 04 | Done. Department: 0.67 auto-routes 63.5% at 90.1% accuracy |
+| Resolution time prediction | [`src/resolution_time.py`](src/resolution_time.py), [`notebooks/04_resolution_time_and_confidence.ipynb`](notebooks/04_resolution_time_and_confidence.ipynb), [`docs/week3/resolution_time_report.md`](docs/week3/resolution_time_report.md) | Done. Test MAE 6.43 h (baseline 10.62 h), median AE 1.23 h, bucket accuracy 0.81 |
+
 ## Week 2 status: text preprocessing and classical baselines
 
 | Deliverable | File |
@@ -49,14 +59,18 @@ When a ticket is created, the system will:
 |   |-- raw/                   put IT_Support_Tickets_csv.bz2 here
 |   |-- interim/               tickets.db (SQLite) built by the loader
 |   |-- processed/             tickets_week2.pkl built by src.build_dataset
-|   `-- stress/                reworded_tickets_v1.csv (55 hand-written test tickets, in git)
+|   |-- stress/                reworded_tickets_v1.csv (55 hand-written test tickets, in git)
+|   `-- week3/                 text_label_counts.csv (PII-free, in git), MiniLM embeddings after Colab
 |-- docs/                      Week 1 documents
-|   `-- week2/                 cleaning log, metrics report, leakage risk log, error analysis
+|   |-- week2/                 cleaning log, metrics report, leakage risk log, error analysis
+|   `-- week3/                 model comparison + confidence threshold, resolution time report
 |-- models/                    saved models (not in git)
 |-- notebooks/
 |   |-- 01_text_eda.ipynb
 |   |-- 02_preprocessing_and_split.ipynb
-|   `-- 03_baseline_classifiers.ipynb
+|   |-- 03_baseline_classifiers.ipynb
+|   |-- 04_resolution_time_and_confidence.ipynb
+|   `-- 05_transformers_colab.ipynb   (run on a Colab GPU)
 |-- reports/
 |   |-- audit/                 audit_summary.json, rule_checks.csv, pii_text_scan.csv, field_availability.csv
 |   |-- figures/               EDA charts (week2/ = confusion matrices, threshold curve, split charts)
@@ -76,10 +90,15 @@ When a ticket is created, the system will:
 |   |-- split.py               near-duplicate clusters and time-based hold-out
 |   |-- build_dataset.py       builds data/processed/tickets_week2.pkl
 |   |-- evaluate.py            metrics, confusion matrices, threshold analysis
-|   `-- train_baselines.py     TF-IDF + LogReg / Naive Bayes / Linear SVM
+|   |-- train_baselines.py     TF-IDF + LogReg / Naive Bayes / Linear SVM
+|   |-- export_text_counts.py  PII-free counts file for Colab
+|   |-- transformer_models.py  TF-IDF vs MiniLM embeddings vs fine-tuned DistilBERT
+|   |-- confidence.py          confidence threshold for manual triage
+|   `-- resolution_time.py     resolution time regression
 |-- tests/
 |   |-- test_week1.py
-|   `-- test_week2.py
+|   |-- test_week2.py
+|   `-- test_week3.py
 |-- requirements.txt
 `-- README.md
 ```
@@ -110,6 +129,15 @@ python -m src.build_dataset      # about 30 s: clean text, flag duplicates, spli
 python -m src.train_baselines    # about 3 min: all baselines, thresholds, experiments -> reports/week2/
 jupyter notebook notebooks/02_preprocessing_and_split.ipynb
 jupyter notebook notebooks/03_baseline_classifiers.ipynb
+```
+
+## How to reproduce Week 3
+
+```bash
+python -m src.export_text_counts # PII-free text/label counts for GPU work -> data/week3/
+python -m src.resolution_time    # about 2.5 min -> reports/week3/resolution_time_*
+python -m src.confidence         # manual-triage thresholds for the TF-IDF models
+# Transformers: open notebooks/05_transformers_colab.ipynb in Colab (T4 GPU) and run all cells
 ```
 
 All randomness goes through `src.config.set_seed()` with seed 42. This covers Python `random`, NumPy, `PYTHONHASHSEED`, and PyTorch when it is installed. Sampling in the notebook and the audit uses `random_state=42`.

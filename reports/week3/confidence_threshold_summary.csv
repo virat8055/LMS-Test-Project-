@@ -1,0 +1,5 @@
+model,class_weight,target,target_auto_accuracy,threshold_from_valid,accuracy_without_threshold,test_auto_share,test_manual_share,test_auto_accuracy,test_auto_macro_f1,test_errors_caught_share,mean_conf_correct,mean_conf_wrong,mean_conf_test_split
+TF-IDF + Logistic Regression,balanced,category,0.95,0.0,1.0,1.0,0.0,1.0,1.0,0.0,,,
+TF-IDF + Logistic Regression,balanced,category (reworded stress set),0.95,0.0,0.3636,1.0,0.0,0.3636,0.3237,0.0,0.576,0.455,0.999
+TF-IDF + Logistic Regression,none,priority,0.6,,0.4908,0.0,1.0,,,,,,
+TF-IDF + Logistic Regression,balanced,assigned_team,0.9,0.67,0.7928,0.6347,0.3653,0.9009,0.865,0.6963,,,

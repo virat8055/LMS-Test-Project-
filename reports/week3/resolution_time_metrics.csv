@@ -1,0 +1,28 @@
+model,split,rows,mae_hours,median_ae_hours,mae_log,bucket_accuracy,bucket_macro_f1,note
+Global median,valid,293232,10.74,1.57,1.0009,0.4165,0.196,
+Global median,test,251096,10.745,1.57,1.0,0.4183,0.1966,
+Global median,test_unseen_wording,25302,10.217,1.56,0.9781,0.4292,0.2002,
+Median by priority,valid,293232,10.619,2.16,0.9611,0.4165,0.196,
+Median by priority,test,251096,10.623,2.16,0.9601,0.4183,0.1966,
+Median by priority,test_unseen_wording,25302,10.101,2.16,0.9399,0.4292,0.2002,
+Median by priority x category,valid,293232,10.29,1.95,0.885,0.51,0.459,
+Median by priority x category,test,251096,10.293,1.925,0.8832,0.5107,0.4593,
+Median by priority x category,test_unseen_wording,25302,9.809,1.97,0.8703,0.5193,0.4662,
+Median by issue text x priority (lookup),valid,293232,6.816,1.2,0.4711,0.8022,0.7993,
+Median by issue text x priority (lookup),test,251096,6.82,1.19,0.4689,0.8024,0.7997,
+Median by issue text x priority (lookup),test_unseen_wording,25302,6.156,1.155,0.4394,0.8114,0.8096,
+Ridge (log target),valid,293232,9.582,2.516,0.7616,0.5632,0.5508,
+Ridge (log target),test,251096,9.598,2.539,0.7623,0.5622,0.5493,
+Ridge (log target),test_unseen_wording,25302,9.099,2.366,0.7412,0.5762,0.5629,
+"Gradient boosting L2, log target, no text embedding",valid,293232,9.794,2.666,0.8549,0.4961,0.4236,"300 trees, 19s"
+"Gradient boosting L2, log target, no text embedding",test,251096,9.807,2.652,0.8533,0.498,0.4246,"300 trees, 19s"
+"Gradient boosting L2, log target, no text embedding",test_unseen_wording,25302,9.784,2.825,0.8886,0.4861,0.3815,"300 trees, 19s"
+"Gradient boosting L2, log target, with text embedding",valid,293232,6.556,1.427,0.4546,0.8096,0.8083,"146 trees, 23s"
+"Gradient boosting L2, log target, with text embedding",test,251096,6.577,1.424,0.4537,0.8096,0.8084,"146 trees, 23s"
+"Gradient boosting L2, log target, with text embedding",test_unseen_wording,25302,6.296,1.397,0.4471,0.8131,0.8106,"146 trees, 23s"
+"Gradient boosting L1, log target, no text embedding",valid,293232,9.628,1.9,0.8147,0.5487,0.512,"300 trees, 26s"
+"Gradient boosting L1, log target, no text embedding",test,251096,9.638,1.881,0.8134,0.5497,0.5122,"300 trees, 26s"
+"Gradient boosting L1, log target, no text embedding",test_unseen_wording,25302,9.632,1.997,0.8398,0.5376,0.485,"300 trees, 26s"
+"Gradient boosting L1, log target, with text embedding",valid,293232,6.412,1.254,0.4477,0.8093,0.8077,"159 trees, 29s"
+"Gradient boosting L1, log target, with text embedding",test,251096,6.434,1.234,0.4464,0.8093,0.8077,"159 trees, 29s"
+"Gradient boosting L1, log target, with text embedding",test_unseen_wording,25302,6.158,1.183,0.4381,0.8131,0.8104,"159 trees, 29s"

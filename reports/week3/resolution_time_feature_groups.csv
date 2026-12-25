@@ -1,0 +1,7 @@
+feature group (shuffled),mae_log_increase
+text embedding,0.8471
+category,0.1384
+priority,0.1103
+ticket length,0.0327
+hour/weekday/month,0.0
+customer + channel fields,0.0

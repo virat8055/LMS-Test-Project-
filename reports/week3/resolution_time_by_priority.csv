@@ -1,0 +1,5 @@
+priority,mae_hours,median_ae_hours,mae_log,bucket_accuracy,bucket_macro_f1,rows
+Low,4.685,0.425,0.3769,0.7815,0.7461,70419.0
+Medium,7.498,1.836,0.4769,0.822,0.8248,83666.0
+High,7.636,1.832,0.4844,0.8442,0.8569,66703.0
+Urgent,4.917,1.161,0.44,0.7619,0.7128,30308.0

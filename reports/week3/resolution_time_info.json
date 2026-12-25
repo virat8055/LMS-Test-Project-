@@ -1,0 +1,11 @@
+{
+  "embedding": "LSA (TF-IDF + SVD, 32 dims)",
+  "train_rows": 798264,
+  "valid_rows": 293232,
+  "test_rows": 251096,
+  "bucket_edges_hours": [
+    1.0,
+    8.0
+  ],
+  "seconds": 139
+}
